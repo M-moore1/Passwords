@@ -1,0 +1,7 @@
+build/
+passman
+vault.pmdb
+*.pmdb
+*.o
+*.d
+.DS_Store
